@@ -1,5 +1,5 @@
 /*  ALTER SESSION set "_ORALCE_SCRIPT"=TRUE;
-    create user Gemini_DB identified by Gemini;
+    create user Gemini_DB identified by "<비밀번호>";
     
 */
 CREATE table User_ID_tbl(                                       /* 유저 아이디 및 패스워드를 저장하는 테이블*/ 
